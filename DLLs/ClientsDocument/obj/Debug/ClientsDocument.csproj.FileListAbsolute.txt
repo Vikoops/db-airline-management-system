@@ -1,0 +1,100 @@
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsDocument.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsDocument.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsMenu.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\DataExport.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.dll.config
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\DataExport.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\DLL_Behavior.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsMenu.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.ClientsForm.resources
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.GenerateResource.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.CopyComplete
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsDocument.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsDocument.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsMenu.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DataExport.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.dll.config
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DataExport.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DLL_Behavior.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsMenu.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.ClientsForm.resources
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.GenerateResource.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.CopyComplete
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsDocument.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsDocument.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsMenu.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DataExport.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DLL_Behavior.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\System.Data.SQLite.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.dll.config
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DataExport.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\DLL_Behavior.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsMenu.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\bin\Debug\System.Data.SQLite.xml
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.AssemblyReference.cache
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.ClientsForm.resources
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.GenerateResource.cache
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.CoreCompileInputs.cache
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.CopyComplete
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsDocument.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsDocument.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsMenu.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\DataExport.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.dll.config
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\DataExport.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\DLL_Behavior.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsMenu.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.ClientsForm.resources
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.GenerateResource.cache
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.CopyComplete
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.pdb
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsDocument.dll
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsDocument.pdb
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsMenu.dll
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.dll
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\DataExport.dll
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\DLL_Behavior.dll
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\System.Data.SQLite.dll
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.pdb
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\DatabaseManagers.dll.config
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\DataExport.pdb
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\DLL_Behavior.pdb
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\ClientsMenu.pdb
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\bin\Debug\System.Data.SQLite.xml
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.AssemblyReference.cache
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.ClientsForm.resources
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.GenerateResource.cache
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.CoreCompileInputs.cache
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.csproj.CopyComplete
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.dll
+C:\Users\danya\Desktop\AirlineManager\DLLs\ClientsDocument\obj\Debug\ClientsDocument.pdb

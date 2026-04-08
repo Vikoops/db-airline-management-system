@@ -1,0 +1,1897 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E43026A8-307A-4AE3-8F07-D258C0DED60B}|DLLs\\ClientsDocument\\ClientsDocument.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\clientsdocument\\clientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E43026A8-307A-4AE3-8F07-D258C0DED60B}|DLLs\\ClientsDocument\\ClientsDocument.csproj|solutionrelative:dlls\\clientsdocument\\clientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43026A8-307A-4AE3-8F07-D258C0DED60B}|DLLs\\ClientsDocument\\ClientsDocument.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\clientsdocument\\clientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43026A8-307A-4AE3-8F07-D258C0DED60B}|DLLs\\ClientsDocument\\ClientsDocument.csproj|solutionrelative:dlls\\clientsdocument\\clientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\datamodels\\clientdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\datamodels\\clientdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\datamodels\\employeedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\datamodels\\employeedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735195C3-1A44-4E25-BE65-4622DB6F589E}|DLLs\\AirlinersMenu\\AirlinersMenu.csproj|c:\\users\\klass\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\airlinemanager\\dlls\\airlinersmenu\\airlinerslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735195C3-1A44-4E25-BE65-4622DB6F589E}|DLLs\\AirlinersMenu\\AirlinersMenu.csproj|solutionrelative:dlls\\airlinersmenu\\airlinerslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735195C3-1A44-4E25-BE65-4622DB6F589E}|DLLs\\AirlinersMenu\\AirlinersMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airlinersmenu\\airlinerslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{735195C3-1A44-4E25-BE65-4622DB6F589E}|DLLs\\AirlinersMenu\\AirlinersMenu.csproj|solutionrelative:dlls\\airlinersmenu\\airlinerslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735195C3-1A44-4E25-BE65-4622DB6F589E}|DLLs\\AirlinersMenu\\AirlinersMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airlinersmenu\\airlinerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{735195C3-1A44-4E25-BE65-4622DB6F589E}|DLLs\\AirlinersMenu\\AirlinersMenu.csproj|solutionrelative:dlls\\airlinersmenu\\airlinerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\accessmenu\\accesslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|solutionrelative:dlls\\accessmenu\\accesslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\accessmenu\\accesslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|solutionrelative:dlls\\accessmenu\\accesslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\accessmenu\\accesselementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|solutionrelative:dlls\\accessmenu\\accesselementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735195C3-1A44-4E25-BE65-4622DB6F589E}|DLLs\\AirlinersMenu\\AirlinersMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airlinersmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735195C3-1A44-4E25-BE65-4622DB6F589E}|DLLs\\AirlinersMenu\\AirlinersMenu.csproj|solutionrelative:dlls\\airlinersmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D8A9C53-A3B8-4B86-BDF7-7823C187F82D}|DLL_Behavior\\DLL_Behavior.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dll_behavior\\dialogsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D8A9C53-A3B8-4B86-BDF7-7823C187F82D}|DLL_Behavior\\DLL_Behavior.csproj|solutionrelative:dll_behavior\\dialogsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D8A9C53-A3B8-4B86-BDF7-7823C187F82D}|DLL_Behavior\\DLL_Behavior.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dll_behavior\\dll_behavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D8A9C53-A3B8-4B86-BDF7-7823C187F82D}|DLL_Behavior\\DLL_Behavior.csproj|solutionrelative:dll_behavior\\dll_behavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\menucreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|solutionrelative:menucreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\accessmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|solutionrelative:dlls\\accessmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dllloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|solutionrelative:dllloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D82639-FE49-4F97-8B64-24EAE2EA0B6F}|DLLs\\EmployeesMenu\\EmployeesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\employeesmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D82639-FE49-4F97-8B64-24EAE2EA0B6F}|DLLs\\EmployeesMenu\\EmployeesMenu.csproj|solutionrelative:dlls\\employeesmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0276D0-1423-4F18-8F02-200E232E7074}|DLLs\\AirlinersDocument\\AirlinersDocument.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airlinersdocument\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF0276D0-1423-4F18-8F02-200E232E7074}|DLLs\\AirlinersDocument\\AirlinersDocument.csproj|solutionrelative:dlls\\airlinersdocument\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\dataencryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\dataencryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43026A8-307A-4AE3-8F07-D258C0DED60B}|DLLs\\ClientsDocument\\ClientsDocument.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\clientsdocument\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43026A8-307A-4AE3-8F07-D258C0DED60B}|DLLs\\ClientsDocument\\ClientsDocument.csproj|solutionrelative:dlls\\clientsdocument\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2E00C11-1491-4A27-AC98-B7BB1EA41010}|DLLs\\TicketClassesMenu\\TicketClassesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\ticketclassesmenu\\classform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E2E00C11-1491-4A27-AC98-B7BB1EA41010}|DLLs\\TicketClassesMenu\\TicketClassesMenu.csproj|solutionrelative:dlls\\ticketclassesmenu\\classform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2E00C11-1491-4A27-AC98-B7BB1EA41010}|DLLs\\TicketClassesMenu\\TicketClassesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\ticketclassesmenu\\classform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2E00C11-1491-4A27-AC98-B7BB1EA41010}|DLLs\\TicketClassesMenu\\TicketClassesMenu.csproj|solutionrelative:dlls\\ticketclassesmenu\\classform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{852774DF-2672-4520-B3C4-A621F12B1661}|DLLs\\AirportsMenu\\AirportsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airportsmenu\\airportslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{852774DF-2672-4520-B3C4-A621F12B1661}|DLLs\\AirportsMenu\\AirportsMenu.csproj|solutionrelative:dlls\\airportsmenu\\airportslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6790D4-7A9A-451B-B6CB-769437CB9A6E}|DLLs\\CitiesMenu\\CitiesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\citiesmenu\\cityform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6790D4-7A9A-451B-B6CB-769437CB9A6E}|DLLs\\CitiesMenu\\CitiesMenu.csproj|solutionrelative:dlls\\citiesmenu\\cityform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6790D4-7A9A-451B-B6CB-769437CB9A6E}|DLLs\\CitiesMenu\\CitiesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\citiesmenu\\citieslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6790D4-7A9A-451B-B6CB-769437CB9A6E}|DLLs\\CitiesMenu\\CitiesMenu.csproj|solutionrelative:dlls\\citiesmenu\\citieslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0276D0-1423-4F18-8F02-200E232E7074}|DLLs\\AirlinersDocument\\AirlinersDocument.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airlinersdocument\\airlinersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BF0276D0-1423-4F18-8F02-200E232E7074}|DLLs\\AirlinersDocument\\AirlinersDocument.csproj|solutionrelative:dlls\\airlinersdocument\\airlinersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D82639-FE49-4F97-8B64-24EAE2EA0B6F}|DLLs\\EmployeesMenu\\EmployeesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\employeesmenu\\employeeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{83D82639-FE49-4F97-8B64-24EAE2EA0B6F}|DLLs\\EmployeesMenu\\EmployeesMenu.csproj|solutionrelative:dlls\\employeesmenu\\employeeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9931B717-E52B-436D-B135-9E1A96A75D89}|DLLs\\FlightsMenu\\FlightsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\flightsmenu\\flightslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9931B717-E52B-436D-B135-9E1A96A75D89}|DLLs\\FlightsMenu\\FlightsMenu.csproj|solutionrelative:dlls\\flightsmenu\\flightslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56B4007-3A60-45AE-BA09-D389CE17EBFF}|DLLs\\JobsMenu\\JobsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\jobsmenu\\jobslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F56B4007-3A60-45AE-BA09-D389CE17EBFF}|DLLs\\JobsMenu\\JobsMenu.csproj|solutionrelative:dlls\\jobsmenu\\jobslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17176B4D-7C9D-42B5-88A4-E7F2A7E16228}|DLLs\\RoutesMenu\\RoutesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\routesmenu\\routeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{17176B4D-7C9D-42B5-88A4-E7F2A7E16228}|DLLs\\RoutesMenu\\RoutesMenu.csproj|solutionrelative:dlls\\routesmenu\\routeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2E00C11-1491-4A27-AC98-B7BB1EA41010}|DLLs\\TicketClassesMenu\\TicketClassesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\ticketclassesmenu\\classeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E2E00C11-1491-4A27-AC98-B7BB1EA41010}|DLLs\\TicketClassesMenu\\TicketClassesMenu.csproj|solutionrelative:dlls\\ticketclassesmenu\\classeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A3D5805-EAB8-451D-95A2-ACBA36078A51}|DLLs\\TypesMenu\\TypesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\typesmenu\\typeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A3D5805-EAB8-451D-95A2-ACBA36078A51}|DLLs\\TypesMenu\\TypesMenu.csproj|solutionrelative:dlls\\typesmenu\\typeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EF07ED-42F5-48BA-89AB-87736BDEEB02}|DLLs\\TicketsMenu\\TicketsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\ticketsmenu\\ticketslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39EF07ED-42F5-48BA-89AB-87736BDEEB02}|DLLs\\TicketsMenu\\TicketsMenu.csproj|solutionrelative:dlls\\ticketsmenu\\ticketslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EF07ED-42F5-48BA-89AB-87736BDEEB02}|DLLs\\TicketsMenu\\TicketsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\ticketsmenu\\ticketslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EF07ED-42F5-48BA-89AB-87736BDEEB02}|DLLs\\TicketsMenu\\TicketsMenu.csproj|solutionrelative:dlls\\ticketsmenu\\ticketslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9931B717-E52B-436D-B135-9E1A96A75D89}|DLLs\\FlightsMenu\\FlightsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\flightsmenu\\flightslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9931B717-E52B-436D-B135-9E1A96A75D89}|DLLs\\FlightsMenu\\FlightsMenu.csproj|solutionrelative:dlls\\flightsmenu\\flightslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\requesthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\requesthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89CAE61A-F1A8-49D6-A830-62E23F8E124A}|DataExport\\DataExport.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dataexport\\imageloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89CAE61A-F1A8-49D6-A830-62E23F8E124A}|DataExport\\DataExport.csproj|solutionrelative:dataexport\\imageloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89CAE61A-F1A8-49D6-A830-62E23F8E124A}|DataExport\\DataExport.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dataexport\\exceldocumentcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89CAE61A-F1A8-49D6-A830-62E23F8E124A}|DataExport\\DataExport.csproj|solutionrelative:dataexport\\exceldocumentcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89CAE61A-F1A8-49D6-A830-62E23F8E124A}|DataExport\\DataExport.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dataexport\\documentcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89CAE61A-F1A8-49D6-A830-62E23F8E124A}|DataExport\\DataExport.csproj|solutionrelative:dataexport\\documentcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A3D5805-EAB8-451D-95A2-ACBA36078A51}|DLLs\\TypesMenu\\TypesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\typesmenu\\typeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A3D5805-EAB8-451D-95A2-ACBA36078A51}|DLLs\\TypesMenu\\TypesMenu.csproj|solutionrelative:dlls\\typesmenu\\typeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A3D5805-EAB8-451D-95A2-ACBA36078A51}|DLLs\\TypesMenu\\TypesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\typesmenu\\typeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A3D5805-EAB8-451D-95A2-ACBA36078A51}|DLLs\\TypesMenu\\TypesMenu.csproj|solutionrelative:dlls\\typesmenu\\typeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A3D5805-EAB8-451D-95A2-ACBA36078A51}|DLLs\\TypesMenu\\TypesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\typesmenu\\typeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A3D5805-EAB8-451D-95A2-ACBA36078A51}|DLLs\\TypesMenu\\TypesMenu.csproj|solutionrelative:dlls\\typesmenu\\typeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A3D5805-EAB8-451D-95A2-ACBA36078A51}|DLLs\\TypesMenu\\TypesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\typesmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A3D5805-EAB8-451D-95A2-ACBA36078A51}|DLLs\\TypesMenu\\TypesMenu.csproj|solutionrelative:dlls\\typesmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EF07ED-42F5-48BA-89AB-87736BDEEB02}|DLLs\\TicketsMenu\\TicketsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\ticketsmenu\\ticketform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EF07ED-42F5-48BA-89AB-87736BDEEB02}|DLLs\\TicketsMenu\\TicketsMenu.csproj|solutionrelative:dlls\\ticketsmenu\\ticketform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EF07ED-42F5-48BA-89AB-87736BDEEB02}|DLLs\\TicketsMenu\\TicketsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\ticketsmenu\\ticketform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39EF07ED-42F5-48BA-89AB-87736BDEEB02}|DLLs\\TicketsMenu\\TicketsMenu.csproj|solutionrelative:dlls\\ticketsmenu\\ticketform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2E00C11-1491-4A27-AC98-B7BB1EA41010}|DLLs\\TicketClassesMenu\\TicketClassesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\ticketclassesmenu\\classeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2E00C11-1491-4A27-AC98-B7BB1EA41010}|DLLs\\TicketClassesMenu\\TicketClassesMenu.csproj|solutionrelative:dlls\\ticketclassesmenu\\classeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17176B4D-7C9D-42B5-88A4-E7F2A7E16228}|DLLs\\RoutesMenu\\RoutesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\routesmenu\\routeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17176B4D-7C9D-42B5-88A4-E7F2A7E16228}|DLLs\\RoutesMenu\\RoutesMenu.csproj|solutionrelative:dlls\\routesmenu\\routeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17176B4D-7C9D-42B5-88A4-E7F2A7E16228}|DLLs\\RoutesMenu\\RoutesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\routesmenu\\routeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17176B4D-7C9D-42B5-88A4-E7F2A7E16228}|DLLs\\RoutesMenu\\RoutesMenu.csproj|solutionrelative:dlls\\routesmenu\\routeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17176B4D-7C9D-42B5-88A4-E7F2A7E16228}|DLLs\\RoutesMenu\\RoutesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\routesmenu\\routeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{17176B4D-7C9D-42B5-88A4-E7F2A7E16228}|DLLs\\RoutesMenu\\RoutesMenu.csproj|solutionrelative:dlls\\routesmenu\\routeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DCD7DE-28A1-4900-8B12-41BE531A229A}|DLLs\\PasswordChangeMenu\\PasswordChangeMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\passwordchangemenu\\formscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3DCD7DE-28A1-4900-8B12-41BE531A229A}|DLLs\\PasswordChangeMenu\\PasswordChangeMenu.csproj|solutionrelative:dlls\\passwordchangemenu\\formscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DCD7DE-28A1-4900-8B12-41BE531A229A}|DLLs\\PasswordChangeMenu\\PasswordChangeMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\passwordchangemenu\\changepasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3DCD7DE-28A1-4900-8B12-41BE531A229A}|DLLs\\PasswordChangeMenu\\PasswordChangeMenu.csproj|solutionrelative:dlls\\passwordchangemenu\\changepasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DCD7DE-28A1-4900-8B12-41BE531A229A}|DLLs\\PasswordChangeMenu\\PasswordChangeMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\passwordchangemenu\\changepasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3DCD7DE-28A1-4900-8B12-41BE531A229A}|DLLs\\PasswordChangeMenu\\PasswordChangeMenu.csproj|solutionrelative:dlls\\passwordchangemenu\\changepasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56B4007-3A60-45AE-BA09-D389CE17EBFF}|DLLs\\JobsMenu\\JobsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\jobsmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56B4007-3A60-45AE-BA09-D389CE17EBFF}|DLLs\\JobsMenu\\JobsMenu.csproj|solutionrelative:dlls\\jobsmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56B4007-3A60-45AE-BA09-D389CE17EBFF}|DLLs\\JobsMenu\\JobsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\jobsmenu\\jobslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56B4007-3A60-45AE-BA09-D389CE17EBFF}|DLLs\\JobsMenu\\JobsMenu.csproj|solutionrelative:dlls\\jobsmenu\\jobslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56B4007-3A60-45AE-BA09-D389CE17EBFF}|DLLs\\JobsMenu\\JobsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\jobsmenu\\jobform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56B4007-3A60-45AE-BA09-D389CE17EBFF}|DLLs\\JobsMenu\\JobsMenu.csproj|solutionrelative:dlls\\jobsmenu\\jobform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56B4007-3A60-45AE-BA09-D389CE17EBFF}|DLLs\\JobsMenu\\JobsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\jobsmenu\\jobform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F56B4007-3A60-45AE-BA09-D389CE17EBFF}|DLLs\\JobsMenu\\JobsMenu.csproj|solutionrelative:dlls\\jobsmenu\\jobform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B72D253-3EB1-4063-9851-D83ECCB56B0A}|DLLs\\InformationMenu\\InformationMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\informationmenu\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3B72D253-3EB1-4063-9851-D83ECCB56B0A}|DLLs\\InformationMenu\\InformationMenu.csproj|solutionrelative:dlls\\informationmenu\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9931B717-E52B-436D-B135-9E1A96A75D89}|DLLs\\FlightsMenu\\FlightsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\flightsmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9931B717-E52B-436D-B135-9E1A96A75D89}|DLLs\\FlightsMenu\\FlightsMenu.csproj|solutionrelative:dlls\\flightsmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9931B717-E52B-436D-B135-9E1A96A75D89}|DLLs\\FlightsMenu\\FlightsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\flightsmenu\\flightform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9931B717-E52B-436D-B135-9E1A96A75D89}|DLLs\\FlightsMenu\\FlightsMenu.csproj|solutionrelative:dlls\\flightsmenu\\flightform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9931B717-E52B-436D-B135-9E1A96A75D89}|DLLs\\FlightsMenu\\FlightsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\flightsmenu\\flightform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9931B717-E52B-436D-B135-9E1A96A75D89}|DLLs\\FlightsMenu\\FlightsMenu.csproj|solutionrelative:dlls\\flightsmenu\\flightform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D82639-FE49-4F97-8B64-24EAE2EA0B6F}|DLLs\\EmployeesMenu\\EmployeesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\employeesmenu\\employeeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D82639-FE49-4F97-8B64-24EAE2EA0B6F}|DLLs\\EmployeesMenu\\EmployeesMenu.csproj|solutionrelative:dlls\\employeesmenu\\employeeslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D82639-FE49-4F97-8B64-24EAE2EA0B6F}|DLLs\\EmployeesMenu\\EmployeesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\employeesmenu\\employeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D82639-FE49-4F97-8B64-24EAE2EA0B6F}|DLLs\\EmployeesMenu\\EmployeesMenu.csproj|solutionrelative:dlls\\employeesmenu\\employeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D82639-FE49-4F97-8B64-24EAE2EA0B6F}|DLLs\\EmployeesMenu\\EmployeesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\employeesmenu\\employeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{83D82639-FE49-4F97-8B64-24EAE2EA0B6F}|DLLs\\EmployeesMenu\\EmployeesMenu.csproj|solutionrelative:dlls\\employeesmenu\\employeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3678E2-1C4C-483C-BAC0-28DAD34B58A3}|DLLs\\ClientsMenu\\ClientsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\clientsmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3678E2-1C4C-483C-BAC0-28DAD34B58A3}|DLLs\\ClientsMenu\\ClientsMenu.csproj|solutionrelative:dlls\\clientsmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3678E2-1C4C-483C-BAC0-28DAD34B58A3}|DLLs\\ClientsMenu\\ClientsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\clientsmenu\\clientslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3678E2-1C4C-483C-BAC0-28DAD34B58A3}|DLLs\\ClientsMenu\\ClientsMenu.csproj|solutionrelative:dlls\\clientsmenu\\clientslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3678E2-1C4C-483C-BAC0-28DAD34B58A3}|DLLs\\ClientsMenu\\ClientsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\clientsmenu\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3678E2-1C4C-483C-BAC0-28DAD34B58A3}|DLLs\\ClientsMenu\\ClientsMenu.csproj|solutionrelative:dlls\\clientsmenu\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6790D4-7A9A-451B-B6CB-769437CB9A6E}|DLLs\\CitiesMenu\\CitiesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\citiesmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6790D4-7A9A-451B-B6CB-769437CB9A6E}|DLLs\\CitiesMenu\\CitiesMenu.csproj|solutionrelative:dlls\\citiesmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6790D4-7A9A-451B-B6CB-769437CB9A6E}|DLLs\\CitiesMenu\\CitiesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\citiesmenu\\cityform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6790D4-7A9A-451B-B6CB-769437CB9A6E}|DLLs\\CitiesMenu\\CitiesMenu.csproj|solutionrelative:dlls\\citiesmenu\\cityform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6790D4-7A9A-451B-B6CB-769437CB9A6E}|DLLs\\CitiesMenu\\CitiesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\citiesmenu\\citieslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6790D4-7A9A-451B-B6CB-769437CB9A6E}|DLLs\\CitiesMenu\\CitiesMenu.csproj|solutionrelative:dlls\\citiesmenu\\citieslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{852774DF-2672-4520-B3C4-A621F12B1661}|DLLs\\AirportsMenu\\AirportsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airportsmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{852774DF-2672-4520-B3C4-A621F12B1661}|DLLs\\AirportsMenu\\AirportsMenu.csproj|solutionrelative:dlls\\airportsmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{852774DF-2672-4520-B3C4-A621F12B1661}|DLLs\\AirportsMenu\\AirportsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airportsmenu\\airportslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{852774DF-2672-4520-B3C4-A621F12B1661}|DLLs\\AirportsMenu\\AirportsMenu.csproj|solutionrelative:dlls\\airportsmenu\\airportslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{852774DF-2672-4520-B3C4-A621F12B1661}|DLLs\\AirportsMenu\\AirportsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airportsmenu\\airportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{852774DF-2672-4520-B3C4-A621F12B1661}|DLLs\\AirportsMenu\\AirportsMenu.csproj|solutionrelative:dlls\\airportsmenu\\airportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{852774DF-2672-4520-B3C4-A621F12B1661}|DLLs\\AirportsMenu\\AirportsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airportsmenu\\airportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{852774DF-2672-4520-B3C4-A621F12B1661}|DLLs\\AirportsMenu\\AirportsMenu.csproj|solutionrelative:dlls\\airportsmenu\\airportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735195C3-1A44-4E25-BE65-4622DB6F589E}|DLLs\\AirlinersMenu\\AirlinersMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airlinersmenu\\airlinerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735195C3-1A44-4E25-BE65-4622DB6F589E}|DLLs\\AirlinersMenu\\AirlinersMenu.csproj|solutionrelative:dlls\\airlinersmenu\\airlinerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0276D0-1423-4F18-8F02-200E232E7074}|DLLs\\AirlinersDocument\\AirlinersDocument.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airlinersdocument\\airlinersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF0276D0-1423-4F18-8F02-200E232E7074}|DLLs\\AirlinersDocument\\AirlinersDocument.csproj|solutionrelative:dlls\\airlinersdocument\\airlinersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\accessmenu\\accesselementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|solutionrelative:dlls\\accessmenu\\accesselementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B72D253-3EB1-4063-9851-D83ECCB56B0A}|DLLs\\InformationMenu\\InformationMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\informationmenu\\helpform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B72D253-3EB1-4063-9851-D83ECCB56B0A}|DLLs\\InformationMenu\\InformationMenu.csproj|solutionrelative:dlls\\informationmenu\\helpform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B72D253-3EB1-4063-9851-D83ECCB56B0A}|DLLs\\InformationMenu\\InformationMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\informationmenu\\helpform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3B72D253-3EB1-4063-9851-D83ECCB56B0A}|DLLs\\InformationMenu\\InformationMenu.csproj|solutionrelative:dlls\\informationmenu\\helpform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B72D253-3EB1-4063-9851-D83ECCB56B0A}|DLLs\\InformationMenu\\InformationMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\informationmenu\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B72D253-3EB1-4063-9851-D83ECCB56B0A}|DLLs\\InformationMenu\\InformationMenu.csproj|solutionrelative:dlls\\informationmenu\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\datamodels\\ticketdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\datamodels\\ticketdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\datamodels\\flightdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\datamodels\\flightdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EF07ED-42F5-48BA-89AB-87736BDEEB02}|DLLs\\TicketsMenu\\TicketsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\ticketsmenu\\ticketform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EF07ED-42F5-48BA-89AB-87736BDEEB02}|DLLs\\TicketsMenu\\TicketsMenu.csproj|solutionrelative:dlls\\ticketsmenu\\ticketform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\datamodels\\airlinerdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\datamodels\\airlinerdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\datamodels\\routedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\datamodels\\routedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9931B717-E52B-436D-B135-9E1A96A75D89}|DLLs\\FlightsMenu\\FlightsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\flightsmenu\\flightform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9931B717-E52B-436D-B135-9E1A96A75D89}|DLLs\\FlightsMenu\\FlightsMenu.csproj|solutionrelative:dlls\\flightsmenu\\flightform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17176B4D-7C9D-42B5-88A4-E7F2A7E16228}|DLLs\\RoutesMenu\\RoutesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\routesmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17176B4D-7C9D-42B5-88A4-E7F2A7E16228}|DLLs\\RoutesMenu\\RoutesMenu.csproj|solutionrelative:dlls\\routesmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\datamodels\\routepointdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\datamodels\\routepointdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\datamodels\\catalogdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\datamodels\\catalogdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2E00C11-1491-4A27-AC98-B7BB1EA41010}|DLLs\\TicketClassesMenu\\TicketClassesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\ticketclassesmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2E00C11-1491-4A27-AC98-B7BB1EA41010}|DLLs\\TicketClassesMenu\\TicketClassesMenu.csproj|solutionrelative:dlls\\ticketclassesmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EF07ED-42F5-48BA-89AB-87736BDEEB02}|DLLs\\TicketsMenu\\TicketsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\ticketsmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EF07ED-42F5-48BA-89AB-87736BDEEB02}|DLLs\\TicketsMenu\\TicketsMenu.csproj|solutionrelative:dlls\\ticketsmenu\\menucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B72D253-3EB1-4063-9851-D83ECCB56B0A}|DLLs\\InformationMenu\\InformationMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\informationmenu\\informationmenucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B72D253-3EB1-4063-9851-D83ECCB56B0A}|DLLs\\InformationMenu\\InformationMenu.csproj|solutionrelative:dlls\\informationmenu\\informationmenucaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3678E2-1C4C-483C-BAC0-28DAD34B58A3}|DLLs\\ClientsMenu\\ClientsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\clientsmenu\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3678E2-1C4C-483C-BAC0-28DAD34B58A3}|DLLs\\ClientsMenu\\ClientsMenu.csproj|solutionrelative:dlls\\clientsmenu\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\datamodels\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\datamodels\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\datamodels\\menudata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\datamodels\\menudata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\datamodels\\airportdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\datamodels\\airportdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6790D4-7A9A-451B-B6CB-769437CB9A6E}|DLLs\\CitiesMenu\\CitiesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\citiesmenu\\citieslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6790D4-7A9A-451B-B6CB-769437CB9A6E}|DLLs\\CitiesMenu\\CitiesMenu.csproj|solutionrelative:dlls\\citiesmenu\\citieslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56B4007-3A60-45AE-BA09-D389CE17EBFF}|DLLs\\JobsMenu\\JobsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\jobsmenu\\jobslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56B4007-3A60-45AE-BA09-D389CE17EBFF}|DLLs\\JobsMenu\\JobsMenu.csproj|solutionrelative:dlls\\jobsmenu\\jobslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735195C3-1A44-4E25-BE65-4622DB6F589E}|DLLs\\AirlinersMenu\\AirlinersMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airlinersmenu\\airlinerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735195C3-1A44-4E25-BE65-4622DB6F589E}|DLLs\\AirlinersMenu\\AirlinersMenu.csproj|solutionrelative:dlls\\airlinersmenu\\airlinerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2E00C11-1491-4A27-AC98-B7BB1EA41010}|DLLs\\TicketClassesMenu\\TicketClassesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\ticketclassesmenu\\classeslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2E00C11-1491-4A27-AC98-B7BB1EA41010}|DLLs\\TicketClassesMenu\\TicketClassesMenu.csproj|solutionrelative:dlls\\ticketclassesmenu\\classeslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A3D5805-EAB8-451D-95A2-ACBA36078A51}|DLLs\\TypesMenu\\TypesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\typesmenu\\typeslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A3D5805-EAB8-451D-95A2-ACBA36078A51}|DLLs\\TypesMenu\\TypesMenu.csproj|solutionrelative:dlls\\typesmenu\\typeslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3678E2-1C4C-483C-BAC0-28DAD34B58A3}|DLLs\\ClientsMenu\\ClientsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\clientsmenu\\clientslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3678E2-1C4C-483C-BAC0-28DAD34B58A3}|DLLs\\ClientsMenu\\ClientsMenu.csproj|solutionrelative:dlls\\clientsmenu\\clientslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D82639-FE49-4F97-8B64-24EAE2EA0B6F}|DLLs\\EmployeesMenu\\EmployeesMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\employeesmenu\\employeeslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D82639-FE49-4F97-8B64-24EAE2EA0B6F}|DLLs\\EmployeesMenu\\EmployeesMenu.csproj|solutionrelative:dlls\\employeesmenu\\employeeslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{852774DF-2672-4520-B3C4-A621F12B1661}|DLLs\\AirportsMenu\\AirportsMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\airportsmenu\\airportslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{852774DF-2672-4520-B3C4-A621F12B1661}|DLLs\\AirportsMenu\\AirportsMenu.csproj|solutionrelative:dlls\\airportsmenu\\airportslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\accessmenu\\accesslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|solutionrelative:dlls\\accessmenu\\accesslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\dlls\\accessmenu\\accesselementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCF7BFEC-6F8D-4747-898F-DC80791E1270}|DLLs\\AccessMenu\\AccessMenu.csproj|solutionrelative:dlls\\accessmenu\\accesselementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F310D63B-A328-4AD8-96C9-429248B23E2A}|AirlineManager.csproj|solutionrelative:loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\databasemanagers\\datamodels\\abstract\\datamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E010C6-DC46-46F7-B73E-D02BB6CDEC66}|DatabaseManagers\\DatabaseManagers.csproj|solutionrelative:databasemanagers\\datamodels\\abstract\\datamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientsForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsDocument\\ClientsForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\ClientsDocument\\ClientsForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsDocument\\ClientsForm.cs*",
+              "RelativeToolTip": "DLLs\\ClientsDocument\\ClientsForm.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.626Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsDocument\\ClientsForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\ClientsDocument\\ClientsForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsDocument\\ClientsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "DLLs\\ClientsDocument\\ClientsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.458Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeData.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\EmployeeData.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataModels\\EmployeeData.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\EmployeeData.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataModels\\EmployeeData.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientData.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\ClientData.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataModels\\ClientData.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\ClientData.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataModels\\ClientData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AirlinersListForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersMenu\\AirlinersListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirlinersMenu\\AirlinersListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersMenu\\AirlinersListForm.cs",
+              "RelativeToolTip": "DLLs\\AirlinersMenu\\AirlinersListForm.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwB4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AirlinersListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersMenu\\AirlinersListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirlinersMenu\\AirlinersListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersMenu\\AirlinersListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "DLLs\\AirlinersMenu\\AirlinersListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.573Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AirlinerForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersMenu\\AirlinerForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirlinersMenu\\AirlinerForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersMenu\\AirlinerForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "DLLs\\AirlinersMenu\\AirlinerForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.637Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccessListForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\AccessListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AccessMenu\\AccessListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\AccessListForm.cs",
+              "RelativeToolTip": "DLLs\\AccessMenu\\AccessListForm.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwFAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccessListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\AccessListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AccessMenu\\AccessListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\AccessListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "DLLs\\AccessMenu\\AccessListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.566Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccessElementForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\AccessElementForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AccessMenu\\AccessElementForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\AccessElementForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "DLLs\\AccessMenu\\AccessElementForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.57Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DialogsManager.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLL_Behavior\\DialogsManager.cs",
+              "RelativeDocumentMoniker": "DLL_Behavior\\DialogsManager.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLL_Behavior\\DialogsManager.cs",
+              "RelativeToolTip": "DLL_Behavior\\DialogsManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Dll_behavior.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLL_Behavior\\Dll_behavior.cs",
+              "RelativeDocumentMoniker": "DLL_Behavior\\Dll_behavior.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLL_Behavior\\Dll_behavior.cs",
+              "RelativeToolTip": "DLL_Behavior\\Dll_behavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersMenu\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirlinersMenu\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersMenu\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\AirlinersMenu\\MenuCaller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MenuCreator.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\MenuCreator.cs",
+              "RelativeDocumentMoniker": "MenuCreator.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\MenuCreator.cs",
+              "RelativeToolTip": "MenuCreator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\AccessMenu\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\AccessMenu\\MenuCaller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\Database.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\Database.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\Database.cs",
+              "RelativeToolTip": "DatabaseManagers\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4EAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DllLoader.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DllLoader.cs",
+              "RelativeDocumentMoniker": "DllLoader.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DllLoader.cs",
+              "RelativeToolTip": "DllLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\EmployeesMenu\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\EmployeesMenu\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\EmployeesMenu\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\EmployeesMenu\\MenuCaller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersDocument\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirlinersDocument\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersDocument\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\AirlinersDocument\\MenuCaller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DataEncryption.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataEncryption.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataEncryption.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataEncryption.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataEncryption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsDocument\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\ClientsDocument\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsDocument\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\ClientsDocument\\MenuCaller.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ClassForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketClassesMenu\\ClassForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\TicketClassesMenu\\ClassForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketClassesMenu\\ClassForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "DLLs\\TicketClassesMenu\\ClassForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ClassForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketClassesMenu\\ClassForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\TicketClassesMenu\\ClassForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketClassesMenu\\ClassForm.cs",
+              "RelativeToolTip": "DLLs\\TicketClassesMenu\\ClassForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AirportsListForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirportsMenu\\AirportsListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirportsMenu\\AirportsListForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\AirlineManager\\DLLs\\AirportsMenu\\AirportsListForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\AirlineManager\\DLLs\\AirportsMenu\\AirportsListForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CitiesListForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\CitiesMenu\\CitiesListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\CitiesMenu\\CitiesListForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\AirlineManager\\DLLs\\CitiesMenu\\CitiesListForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\AirlineManager\\DLLs\\CitiesMenu\\CitiesListForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CityForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\CitiesMenu\\CityForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\CitiesMenu\\CityForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\AirlineManager\\DLLs\\CitiesMenu\\CityForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\AirlineManager\\DLLs\\CitiesMenu\\CityForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AirlinersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersDocument\\AirlinersForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirlinersDocument\\AirlinersForm.cs",
+              "ToolTip": "C:\\Users\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\AirlinersDocument\\AirlinersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\AirlinersDocument\\AirlinersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EmployeesListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\EmployeesMenu\\EmployeesListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\EmployeesMenu\\EmployeesListForm.cs",
+              "ToolTip": "C:\\Users\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\EmployeesMenu\\EmployeesListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\EmployeesMenu\\EmployeesListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FlightsListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\FlightsMenu\\FlightsListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\FlightsMenu\\FlightsListForm.cs",
+              "ToolTip": "C:\\Users\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\FlightsMenu\\FlightsListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\FlightsMenu\\FlightsListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "JobsListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\JobsMenu\\JobsListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\JobsMenu\\JobsListForm.cs",
+              "ToolTip": "C:\\Users\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\JobsMenu\\JobsListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\JobsMenu\\JobsListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RoutesListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\RoutesMenu\\RoutesListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\RoutesMenu\\RoutesListForm.cs",
+              "ToolTip": "C:\\Users\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\RoutesMenu\\RoutesListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\RoutesMenu\\RoutesListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ClassesListForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketClassesMenu\\ClassesListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\TicketClassesMenu\\ClassesListForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\AirlineManager\\DLLs\\TicketClassesMenu\\ClassesListForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\AirlineManager\\DLLs\\TicketClassesMenu\\ClassesListForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TypesListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TypesMenu\\TypesListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\TypesMenu\\TypesListForm.cs",
+              "ToolTip": "C:\\Users\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\TypesMenu\\TypesListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\TypesMenu\\TypesListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TicketsListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketsMenu\\TicketsListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\TicketsMenu\\TicketsListForm.cs",
+              "ToolTip": "C:\\Users\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\TicketsMenu\\TicketsListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\Kirill\\Desktop\\\u0417\u0430\u043A\u0430\u0437\u044B\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F v3\\AirlineManager\\DLLs\\TicketsMenu\\TicketsListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TicketsListForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketsMenu\\TicketsListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\TicketsMenu\\TicketsListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketsMenu\\TicketsListForm.cs",
+              "RelativeToolTip": "DLLs\\TicketsMenu\\TicketsListForm.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAAAIwGMAAACdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FlightsListForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\FlightsMenu\\FlightsListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\FlightsMenu\\FlightsListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\FlightsMenu\\FlightsListForm.cs",
+              "RelativeToolTip": "DLLs\\FlightsMenu\\FlightsListForm.cs",
+              "ViewState": "AQIAAFMAAAAAAAAAAAAIwGUAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DocumentCreator.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DataExport\\DocumentCreator.cs",
+              "RelativeDocumentMoniker": "DataExport\\DocumentCreator.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DataExport\\DocumentCreator.cs",
+              "RelativeToolTip": "DataExport\\DocumentCreator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ExcelDocumentCreator.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DataExport\\ExcelDocumentCreator.cs",
+              "RelativeDocumentMoniker": "DataExport\\ExcelDocumentCreator.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DataExport\\ExcelDocumentCreator.cs",
+              "RelativeToolTip": "DataExport\\ExcelDocumentCreator.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAgwA8AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ImageLoader.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DataExport\\ImageLoader.cs",
+              "RelativeDocumentMoniker": "DataExport\\ImageLoader.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DataExport\\ImageLoader.cs",
+              "RelativeToolTip": "DataExport\\ImageLoader.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RequestHandler.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\RequestHandler.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\RequestHandler.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\RequestHandler.cs",
+              "RelativeToolTip": "DatabaseManagers\\RequestHandler.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "TypesListForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TypesMenu\\TypesListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\TypesMenu\\TypesListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TypesMenu\\TypesListForm.cs",
+              "RelativeToolTip": "DLLs\\TypesMenu\\TypesListForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAF8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "TypeForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TypesMenu\\TypeForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\TypesMenu\\TypeForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TypesMenu\\TypeForm.cs",
+              "RelativeToolTip": "DLLs\\TypesMenu\\TypeForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAE8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "TypeForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TypesMenu\\TypeForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\TypesMenu\\TypeForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\TypesMenu\\TypeForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\TypesMenu\\TypeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TypesMenu\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\TypesMenu\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TypesMenu\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\TypesMenu\\MenuCaller.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "TicketForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketsMenu\\TicketForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\TicketsMenu\\TicketForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketsMenu\\TicketForm.cs",
+              "RelativeToolTip": "DLLs\\TicketsMenu\\TicketForm.cs",
+              "ViewState": "AQIAANIAAAAAAAAAAAAwwOQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "TicketForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketsMenu\\TicketForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\TicketsMenu\\TicketForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\TicketsMenu\\TicketForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\TicketsMenu\\TicketForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ClassesListForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketClassesMenu\\ClassesListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\TicketClassesMenu\\ClassesListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketClassesMenu\\ClassesListForm.cs",
+              "RelativeToolTip": "DLLs\\TicketClassesMenu\\ClassesListForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "RoutesListForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\RoutesMenu\\RoutesListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\RoutesMenu\\RoutesListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\RoutesMenu\\RoutesListForm.cs",
+              "RelativeToolTip": "DLLs\\RoutesMenu\\RoutesListForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RouteForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\RoutesMenu\\RouteForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\RoutesMenu\\RouteForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\RoutesMenu\\RouteForm.cs",
+              "RelativeToolTip": "DLLs\\RoutesMenu\\RouteForm.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAJoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "RouteForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\RoutesMenu\\RouteForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\RoutesMenu\\RouteForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\RoutesMenu\\RouteForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\RoutesMenu\\RouteForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "FormsController.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\PasswordChangeMenu\\FormsController.cs",
+              "RelativeDocumentMoniker": "DLLs\\PasswordChangeMenu\\FormsController.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\PasswordChangeMenu\\FormsController.cs",
+              "RelativeToolTip": "DLLs\\PasswordChangeMenu\\FormsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ChangePasswordForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\PasswordChangeMenu\\ChangePasswordForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\PasswordChangeMenu\\ChangePasswordForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\PasswordChangeMenu\\ChangePasswordForm.cs",
+              "RelativeToolTip": "DLLs\\PasswordChangeMenu\\ChangePasswordForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ChangePasswordForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\PasswordChangeMenu\\ChangePasswordForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\PasswordChangeMenu\\ChangePasswordForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\PasswordChangeMenu\\ChangePasswordForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\PasswordChangeMenu\\ChangePasswordForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\JobsMenu\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\JobsMenu\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\JobsMenu\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\JobsMenu\\MenuCaller.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAIAwwBIAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "JobsListForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\JobsMenu\\JobsListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\JobsMenu\\JobsListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\JobsMenu\\JobsListForm.cs",
+              "RelativeToolTip": "DLLs\\JobsMenu\\JobsListForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAF8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "JobForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\JobsMenu\\JobForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\JobsMenu\\JobForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\JobsMenu\\JobForm.cs",
+              "RelativeToolTip": "DLLs\\JobsMenu\\JobForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "JobForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\JobsMenu\\JobForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\JobsMenu\\JobForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\JobsMenu\\JobForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\JobsMenu\\JobForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "AboutForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\InformationMenu\\AboutForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\InformationMenu\\AboutForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\InformationMenu\\AboutForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\InformationMenu\\AboutForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\FlightsMenu\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\FlightsMenu\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\FlightsMenu\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\FlightsMenu\\MenuCaller.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "FlightForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\FlightsMenu\\FlightForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\FlightsMenu\\FlightForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\FlightsMenu\\FlightForm.cs",
+              "RelativeToolTip": "DLLs\\FlightsMenu\\FlightForm.cs",
+              "ViewState": "AQIAAK4AAAAAAAAAAAA1wL0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "FlightForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\FlightsMenu\\FlightForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\FlightsMenu\\FlightForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\FlightsMenu\\FlightForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\FlightsMenu\\FlightForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "EmployeesListForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\EmployeesMenu\\EmployeesListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\EmployeesMenu\\EmployeesListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\EmployeesMenu\\EmployeesListForm.cs",
+              "RelativeToolTip": "DLLs\\EmployeesMenu\\EmployeesListForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAGUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "EmployeeForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\EmployeesMenu\\EmployeeForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\EmployeesMenu\\EmployeeForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\EmployeesMenu\\EmployeeForm.cs",
+              "RelativeToolTip": "DLLs\\EmployeesMenu\\EmployeeForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAGQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "EmployeeForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\EmployeesMenu\\EmployeeForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\EmployeesMenu\\EmployeeForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\EmployeesMenu\\EmployeeForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\EmployeesMenu\\EmployeeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsMenu\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\ClientsMenu\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsMenu\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\ClientsMenu\\MenuCaller.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ClientsListForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsMenu\\ClientsListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\ClientsMenu\\ClientsListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsMenu\\ClientsListForm.cs",
+              "RelativeToolTip": "DLLs\\ClientsMenu\\ClientsListForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ClientForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsMenu\\ClientForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\ClientsMenu\\ClientForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsMenu\\ClientForm.cs",
+              "RelativeToolTip": "DLLs\\ClientsMenu\\ClientForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\CitiesMenu\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\CitiesMenu\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\CitiesMenu\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\CitiesMenu\\MenuCaller.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABIAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "CityForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\CitiesMenu\\CityForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\CitiesMenu\\CityForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\CitiesMenu\\CityForm.cs",
+              "RelativeToolTip": "DLLs\\CitiesMenu\\CityForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "CitiesListForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\CitiesMenu\\CitiesListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\CitiesMenu\\CitiesListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\CitiesMenu\\CitiesListForm.cs",
+              "RelativeToolTip": "DLLs\\CitiesMenu\\CitiesListForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirportsMenu\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirportsMenu\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirportsMenu\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\AirportsMenu\\MenuCaller.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "AirportsListForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirportsMenu\\AirportsListForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirportsMenu\\AirportsListForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirportsMenu\\AirportsListForm.cs",
+              "RelativeToolTip": "DLLs\\AirportsMenu\\AirportsListForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "AirportForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirportsMenu\\AirportForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirportsMenu\\AirportForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirportsMenu\\AirportForm.cs",
+              "RelativeToolTip": "DLLs\\AirportsMenu\\AirportForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAGIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "AirportForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirportsMenu\\AirportForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirportsMenu\\AirportForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\AirportsMenu\\AirportForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\AirportsMenu\\AirportForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "AirlinerForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersMenu\\AirlinerForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirlinersMenu\\AirlinerForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersMenu\\AirlinerForm.cs",
+              "RelativeToolTip": "DLLs\\AirlinersMenu\\AirlinerForm.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "AirlinersForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersDocument\\AirlinersForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirlinersDocument\\AirlinersForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersDocument\\AirlinersForm.cs",
+              "RelativeToolTip": "DLLs\\AirlinersDocument\\AirlinersForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "AccessElementForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\AccessElementForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\AccessMenu\\AccessElementForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\AccessElementForm.cs",
+              "RelativeToolTip": "DLLs\\AccessMenu\\AccessElementForm.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "HelpForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\InformationMenu\\HelpForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\InformationMenu\\HelpForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\InformationMenu\\HelpForm.cs",
+              "RelativeToolTip": "DLLs\\InformationMenu\\HelpForm.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAcwB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "FlightData.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\FlightData.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataModels\\FlightData.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\FlightData.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataModels\\FlightData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "TicketData.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\TicketData.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataModels\\TicketData.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\TicketData.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataModels\\TicketData.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAA1wBgAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\App.config",
+              "RelativeDocumentMoniker": "DatabaseManagers\\App.config",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\App.config",
+              "RelativeToolTip": "DatabaseManagers\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-12-16T05:09:48.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "HelpForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\InformationMenu\\HelpForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\InformationMenu\\HelpForm.cs",
+              "ToolTip": "C:\\Users\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\InformationMenu\\HelpForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\danya\\Desktop\\Airlines\\AirlineManager\\DLLs\\InformationMenu\\HelpForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "AboutForm.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\InformationMenu\\AboutForm.cs",
+              "RelativeDocumentMoniker": "DLLs\\InformationMenu\\AboutForm.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\InformationMenu\\AboutForm.cs",
+              "RelativeToolTip": "DLLs\\InformationMenu\\AboutForm.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAcwCYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-16T05:09:48.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "TicketForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketsMenu\\TicketForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\TicketsMenu\\TicketForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketsMenu\\TicketForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\TicketsMenu\\TicketForm.Designer.cs",
+              "ViewState": "AQIAANgAAAAAAAAAAAAcwOMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-16T05:09:48.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "AirlinerData.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\AirlinerData.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataModels\\AirlinerData.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\AirlinerData.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataModels\\AirlinerData.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAiwBAAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "RouteData.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\RouteData.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataModels\\RouteData.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\RouteData.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataModels\\RouteData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "FlightForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\FlightsMenu\\FlightForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\FlightsMenu\\FlightForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\FlightsMenu\\FlightForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\FlightsMenu\\FlightForm.Designer.cs",
+              "ViewState": "AQIAAKgAAAAAAAAAAAAuwMAAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-16T05:09:48.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\RoutesMenu\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\RoutesMenu\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\RoutesMenu\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\RoutesMenu\\MenuCaller.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "CatalogData.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\CatalogData.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataModels\\CatalogData.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\CatalogData.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataModels\\CatalogData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAgAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "RoutePointData.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\RoutePointData.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataModels\\RoutePointData.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\RoutePointData.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataModels\\RoutePointData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketClassesMenu\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\TicketClassesMenu\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketClassesMenu\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\TicketClassesMenu\\MenuCaller.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAIAwwAoAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "MenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketsMenu\\MenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\TicketsMenu\\MenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketsMenu\\MenuCaller.cs",
+              "RelativeToolTip": "DLLs\\TicketsMenu\\MenuCaller.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAIAwwBIAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "InformationMenuCaller.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\InformationMenu\\InformationMenuCaller.cs",
+              "RelativeDocumentMoniker": "DLLs\\InformationMenu\\InformationMenuCaller.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\InformationMenu\\InformationMenuCaller.cs",
+              "RelativeToolTip": "DLLs\\InformationMenu\\InformationMenuCaller.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "ClientForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsMenu\\ClientForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\ClientsMenu\\ClientForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsMenu\\ClientForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\ClientsMenu\\ClientForm.Designer.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAmwEAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "UserData.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\UserData.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataModels\\UserData.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\UserData.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataModels\\UserData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "MenuData.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\MenuData.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataModels\\MenuData.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\MenuData.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataModels\\MenuData.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAQwBYAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "AirportData.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\AirportData.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataModels\\AirportData.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\AirportData.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataModels\\AirportData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "CitiesListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\CitiesMenu\\CitiesListForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\CitiesMenu\\CitiesListForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\CitiesMenu\\CitiesListForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\CitiesMenu\\CitiesListForm.Designer.cs",
+              "ViewState": "AQIAAE8AAAAAAAAAAIAwwG8AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-16T05:09:48.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "JobsListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\JobsMenu\\JobsListForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\JobsMenu\\JobsListForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\JobsMenu\\JobsListForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\JobsMenu\\JobsListForm.Designer.cs",
+              "ViewState": "AQIAAF8AAAAAAAAAAIAwwG8AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-16T05:09:48.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "AirlinerForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersMenu\\AirlinerForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirlinersMenu\\AirlinerForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirlinersMenu\\AirlinerForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\AirlinersMenu\\AirlinerForm.Designer.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAgwIUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "ClassesListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketClassesMenu\\ClassesListForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\TicketClassesMenu\\ClassesListForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TicketClassesMenu\\ClassesListForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\TicketClassesMenu\\ClassesListForm.Designer.cs",
+              "ViewState": "AQIAAFsAAAAAAAAAAAAvwG8AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-16T05:09:48.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "TypesListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TypesMenu\\TypesListForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\TypesMenu\\TypesListForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\TypesMenu\\TypesListForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\TypesMenu\\TypesListForm.Designer.cs",
+              "ViewState": "AQIAAFsAAAAAAAAAAAAvwG8AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-16T05:09:48.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "EmployeesListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\EmployeesMenu\\EmployeesListForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\EmployeesMenu\\EmployeesListForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\EmployeesMenu\\EmployeesListForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\EmployeesMenu\\EmployeesListForm.Designer.cs",
+              "ViewState": "AQIAAGUAAAAAAAAAAAAvwHgAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-16T05:09:48.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "ClientsListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsMenu\\ClientsListForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\ClientsMenu\\ClientsListForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\ClientsMenu\\ClientsListForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\ClientsMenu\\ClientsListForm.Designer.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAvwHYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-12-16T05:09:48.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "AirportsListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirportsMenu\\AirportsListForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\AirportsMenu\\AirportsListForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AirportsMenu\\AirportsListForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\AirportsMenu\\AirportsListForm.Designer.cs",
+              "ViewState": "AQIAAGUAAAAAAAAAAAAgwHYAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-16T05:09:48.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "AccessListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\AccessListForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\AccessMenu\\AccessListForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\AccessListForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\AccessMenu\\AccessListForm.Designer.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAuwJoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "AccessElementForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\AccessElementForm.Designer.cs",
+              "RelativeDocumentMoniker": "DLLs\\AccessMenu\\AccessElementForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DLLs\\AccessMenu\\AccessElementForm.Designer.cs",
+              "RelativeToolTip": "DLLs\\AccessMenu\\AccessElementForm.Designer.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAvwC8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\LoginForm.Designer.cs",
+              "RelativeToolTip": "LoginForm.Designer.cs",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAAAE0AAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "DataModel.cs",
+              "DocumentMoniker": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\Abstract\\DataModel.cs",
+              "RelativeDocumentMoniker": "DatabaseManagers\\DataModels\\Abstract\\DataModel.cs",
+              "ToolTip": "C:\\Users\\klass\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\AirlineManager\\DatabaseManagers\\DataModels\\Abstract\\DataModel.cs",
+              "RelativeToolTip": "DatabaseManagers\\DataModels\\Abstract\\DataModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T05:09:48.681Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 59,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

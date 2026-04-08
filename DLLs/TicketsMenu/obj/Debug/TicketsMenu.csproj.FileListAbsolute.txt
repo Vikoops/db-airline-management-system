@@ -1,0 +1,85 @@
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\bin\Debug\TicketsMenu.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\bin\Debug\TicketsMenu.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\bin\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.dll.config
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\bin\Debug\DLL_Behavior.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.TicketForm.resources
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.TicketsListForm.resources
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.GenerateResource.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.CopyComplete
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\TicketsMenu.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\TicketsMenu.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.dll.config
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\DLL_Behavior.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.TicketForm.resources
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.TicketsListForm.resources
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.GenerateResource.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.CopyComplete
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\TicketsMenu.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\TicketsMenu.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\DLL_Behavior.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\System.Data.SQLite.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.dll.config
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\DLL_Behavior.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\bin\Debug\System.Data.SQLite.xml
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.AssemblyReference.cache
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.TicketForm.resources
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.TicketsListForm.resources
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.GenerateResource.cache
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.CoreCompileInputs.cache
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.CopyComplete
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\bin\Debug\TicketsMenu.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\bin\Debug\TicketsMenu.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\bin\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.dll.config
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\bin\Debug\DLL_Behavior.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.TicketForm.resources
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.TicketsListForm.resources
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.GenerateResource.cache
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.CopyComplete
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.pdb
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\bin\Debug\TicketsMenu.dll
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\bin\Debug\TicketsMenu.pdb
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.dll
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\bin\Debug\DLL_Behavior.dll
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\bin\Debug\System.Data.SQLite.dll
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.pdb
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\bin\Debug\DatabaseManagers.dll.config
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\bin\Debug\DLL_Behavior.pdb
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\bin\Debug\System.Data.SQLite.xml
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.AssemblyReference.cache
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.TicketForm.resources
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.TicketsListForm.resources
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.GenerateResource.cache
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.CoreCompileInputs.cache
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.csproj.CopyComplete
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.dll
+C:\Users\danya\Desktop\AirlineManager\DLLs\TicketsMenu\obj\Debug\TicketsMenu.pdb

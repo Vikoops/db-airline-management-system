@@ -1,0 +1,12 @@
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLL_Behavior\bin\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLL_Behavior\bin\Debug\DLL_Behavior.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLL_Behavior\obj\Debug\DLL_Behavior.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLL_Behavior\obj\Debug\DLL_Behavior.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLL_Behavior\obj\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DLL_Behavior\obj\Debug\DLL_Behavior.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLL_Behavior\bin\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLL_Behavior\bin\Debug\DLL_Behavior.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLL_Behavior\obj\Debug\DLL_Behavior.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLL_Behavior\obj\Debug\DLL_Behavior.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLL_Behavior\obj\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DLL_Behavior\obj\Debug\DLL_Behavior.pdb

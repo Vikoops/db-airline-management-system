@@ -1,0 +1,96 @@
+D:\VS_Projects\ShippingCompanyManager\DataExport\bin\Debug\DataExport.dll
+D:\VS_Projects\ShippingCompanyManager\DataExport\bin\Debug\DataExport.pdb
+D:\VS_Projects\ShippingCompanyManager\DataExport\bin\Debug\DatabaseManager.dll
+D:\VS_Projects\ShippingCompanyManager\DataExport\bin\Debug\DLLsMenu.dll
+D:\VS_Projects\ShippingCompanyManager\DataExport\bin\Debug\MenuInterface.dll
+D:\VS_Projects\ShippingCompanyManager\DataExport\bin\Debug\PresenterContext.dll
+D:\VS_Projects\ShippingCompanyManager\DataExport\bin\Debug\System.Data.SQLite.dll
+D:\VS_Projects\ShippingCompanyManager\DataExport\bin\Debug\DatabaseManager.pdb
+D:\VS_Projects\ShippingCompanyManager\DataExport\bin\Debug\DLLsMenu.pdb
+D:\VS_Projects\ShippingCompanyManager\DataExport\bin\Debug\MenuInterface.pdb
+D:\VS_Projects\ShippingCompanyManager\DataExport\bin\Debug\PresenterContext.pdb
+D:\VS_Projects\ShippingCompanyManager\DataExport\bin\Debug\System.Data.SQLite.xml
+D:\VS_Projects\ShippingCompanyManager\DataExport\obj\Debug\DataExport.csproj.AssemblyReference.cache
+D:\VS_Projects\ShippingCompanyManager\DataExport\obj\Debug\DataExport.csproj.ResolveComReference.cache
+D:\VS_Projects\ShippingCompanyManager\DataExport\obj\Debug\DataExport.csproj.CoreCompileInputs.cache
+D:\VS_Projects\ShippingCompanyManager\DataExport\obj\Debug\DataExport.csproj.CopyComplete
+D:\VS_Projects\ShippingCompanyManager\DataExport\obj\Debug\DataExport.dll
+D:\VS_Projects\ShippingCompanyManager\DataExport\obj\Debug\DataExport.pdb
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\bin\Debug\DataExport.dll
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\bin\Debug\DataExport.pdb
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\bin\Debug\DatabaseManager.dll
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\bin\Debug\DLLsMenu.dll
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\bin\Debug\MenuInterface.dll
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\bin\Debug\PresenterContext.dll
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\bin\Debug\DatabaseManager.pdb
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\bin\Debug\DLLsMenu.pdb
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\bin\Debug\MenuInterface.pdb
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\bin\Debug\PresenterContext.pdb
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\obj\Debug\DataExport.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\obj\Debug\DataExport.csproj.ResolveComReference.cache
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\obj\Debug\DataExport.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\obj\Debug\DataExport.csproj.CopyComplete
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\obj\Debug\DataExport.dll
+C:\Users\Kirill\Desktop\ShippingCompanyManager\DataExport\obj\Debug\DataExport.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\bin\Debug\DataExport.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\bin\Debug\DataExport.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\bin\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\bin\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\bin\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\bin\Debug\DatabaseManagers.dll.config
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\bin\Debug\DLL_Behavior.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\obj\Debug\DataExport.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\obj\Debug\DataExport.csproj.ResolveComReference.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\obj\Debug\DataExport.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\obj\Debug\DataExport.csproj.CopyComplete
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\obj\Debug\DataExport.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DataExport\obj\Debug\DataExport.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DataExport.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DataExport.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DatabaseManagers.dll.config
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DLL_Behavior.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\obj\Debug\DataExport.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\obj\Debug\DataExport.csproj.ResolveComReference.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\obj\Debug\DataExport.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\obj\Debug\DataExport.csproj.CopyComplete
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\obj\Debug\DataExport.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DataExport\obj\Debug\DataExport.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DataExport.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DataExport.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DatabaseManagers.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DLL_Behavior.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\System.Data.SQLite.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DatabaseManagers.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DatabaseManagers.dll.config
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\DLL_Behavior.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\bin\Debug\System.Data.SQLite.xml
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\obj\Debug\DataExport.csproj.AssemblyReference.cache
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\obj\Debug\DataExport.csproj.ResolveComReference.cache
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\obj\Debug\DataExport.csproj.CoreCompileInputs.cache
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\obj\Debug\DataExport.csproj.CopyComplete
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\obj\Debug\DataExport.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DataExport\obj\Debug\DataExport.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\bin\Debug\DataExport.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\bin\Debug\DataExport.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\bin\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\bin\Debug\DLL_Behavior.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\bin\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\bin\Debug\DatabaseManagers.dll.config
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\bin\Debug\DLL_Behavior.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\obj\Debug\DataExport.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\obj\Debug\DataExport.csproj.ResolveComReference.cache
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\obj\Debug\DataExport.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\obj\Debug\DataExport.csproj.CopyComplete
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\obj\Debug\DataExport.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DataExport\obj\Debug\DataExport.pdb

@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F310D63B-A328-4AD8-96C9-429248B23E2A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>AirlineManager</RootNamespace>
+    <AssemblyName>AirlineManager</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DllLoader.cs" />
+    <Compile Include="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenuCreator.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="DatabaseManagers\DatabaseManagers.csproj">
+      <Project>{91e010c6-dc46-46f7-b73e-d02bb6cdec66}</Project>
+      <Name>DatabaseManagers</Name>
+    </ProjectReference>
+    <ProjectReference Include="DataExport\DataExport.csproj">
+      <Project>{89cae61a-f1a8-49d6-a830-62e23f8e124a}</Project>
+      <Name>DataExport</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\AccessMenu\AccessMenu.csproj">
+      <Project>{fcf7bfec-6f8d-4747-898f-dc80791e1270}</Project>
+      <Name>AccessMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\AirlinersDocument\AirlinersDocument.csproj">
+      <Project>{bf0276d0-1423-4f18-8f02-200e232e7074}</Project>
+      <Name>AirlinersDocument</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\AirlinersMenu\AirlinersMenu.csproj">
+      <Project>{735195c3-1a44-4e25-be65-4622db6f589e}</Project>
+      <Name>AirlinersMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\AirportsMenu\AirportsMenu.csproj">
+      <Project>{852774df-2672-4520-b3c4-a621f12b1661}</Project>
+      <Name>AirportsMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\CitiesMenu\CitiesMenu.csproj">
+      <Project>{5e6790d4-7a9a-451b-b6cb-769437cb9a6e}</Project>
+      <Name>CitiesMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\ClientsDocument\ClientsDocument.csproj">
+      <Project>{e43026a8-307a-4ae3-8f07-d258c0ded60b}</Project>
+      <Name>ClientsDocument</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\ClientsMenu\ClientsMenu.csproj">
+      <Project>{fb3678e2-1c4c-483c-bac0-28dad34b58a3}</Project>
+      <Name>ClientsMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\EmployeesMenu\EmployeesMenu.csproj">
+      <Project>{83d82639-fe49-4f97-8b64-24eae2ea0b6f}</Project>
+      <Name>EmployeesMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\FlightsMenu\FlightsMenu.csproj">
+      <Project>{9931b717-e52b-436d-b135-9e1a96a75d89}</Project>
+      <Name>FlightsMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\InformationMenu\InformationMenu.csproj">
+      <Project>{3b72d253-3eb1-4063-9851-d83eccb56b0a}</Project>
+      <Name>InformationMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\JobsMenu\JobsMenu.csproj">
+      <Project>{f56b4007-3a60-45ae-ba09-d389ce17ebff}</Project>
+      <Name>JobsMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\PasswordChangeMenu\PasswordChangeMenu.csproj">
+      <Project>{d3dcd7de-28a1-4900-8b12-41be531a229a}</Project>
+      <Name>PasswordChangeMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\RoutesMenu\RoutesMenu.csproj">
+      <Project>{17176b4d-7c9d-42b5-88a4-e7f2a7e16228}</Project>
+      <Name>RoutesMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\TicketClassesMenu\TicketClassesMenu.csproj">
+      <Project>{e2e00c11-1491-4a27-ac98-b7bb1ea41010}</Project>
+      <Name>TicketClassesMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\TicketsMenu\TicketsMenu.csproj">
+      <Project>{39ef07ed-42f5-48ba-89ab-87736bdeeb02}</Project>
+      <Name>TicketsMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLLs\TypesMenu\TypesMenu.csproj">
+      <Project>{2a3d5805-eab8-451d-95a2-acba36078a51}</Project>
+      <Name>TypesMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="DLL_Behavior\DLL_Behavior.csproj">
+      <Project>{3d8a9c53-a3b8-4b86-bdf7-7823c187f82d}</Project>
+      <Name>DLL_Behavior</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

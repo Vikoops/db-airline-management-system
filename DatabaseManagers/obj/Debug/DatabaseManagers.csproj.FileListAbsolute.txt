@@ -1,0 +1,48 @@
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DatabaseManagers\bin\Debug\DatabaseManagers.dll.config
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DatabaseManagers\bin\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DatabaseManagers\bin\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.csproj.CopyComplete
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Airline\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\DatabaseManagers.dll.config
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.csproj.CopyComplete
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Airlines\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\DatabaseManagers.dll.config
+C:\Users\danya\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\DatabaseManagers.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\DatabaseManagers.pdb
+C:\Users\danya\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.xml
+C:\Users\danya\Desktop\Airlines\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.csproj.AssemblyReference.cache
+C:\Users\danya\Desktop\Airlines\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.csproj.CoreCompileInputs.cache
+C:\Users\danya\Desktop\Airlines\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.csproj.CopyComplete
+C:\Users\danya\Desktop\Airlines\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.dll
+C:\Users\danya\Desktop\Airlines\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DatabaseManagers\bin\Debug\DatabaseManagers.dll.config
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DatabaseManagers\bin\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DatabaseManagers\bin\Debug\DatabaseManagers.pdb
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DatabaseManagers\bin\Debug\System.Data.SQLite.xml
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.csproj.AssemblyReference.cache
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.csproj.CopyComplete
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.dll
+C:\Users\Kirill\Desktop\Заказы\Курсовая v3\AirlineManager\DatabaseManagers\obj\Debug\DatabaseManagers.pdb
